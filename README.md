@@ -126,11 +126,10 @@ My primary focus is Data Engineering, and my background in **Applied Geoinformat
 
 ## Engineering Principles
 
-I care about more than getting a pipeline to run once.
-
-I design around **defensive engineering, idempotency, automated testing, failure recovery, and reproducible infrastructure** so data platforms stay reliable as sources and schemas evolve.
-
-When upstream data is messy or late-arriving, I prefer to handle it explicitly in the architecture rather than patch the numbers downstream.
+- **Defensive Engineering:** I anticipate data and pipeline failures early and guard against them upstream before bad inputs, duplicates, can break downstream models or reports.
+- **Separation of Concerns:** I keep ingestion, transformation, orchestration, infrastructure, and analytics layers cleanly decoupled so each component stays modular, maintainable, and easy to change independently.
+- **Production-Grade Discipline:** Every workflow is built to production standards: idempotent pipelines, automated testing, and reliable retry mechanisms rather than quick, one-off scripts.
+- **Reproducible, Cost-Conscious Infrastructure:** I rely on open-source tooling, containerization, and Infrastructure as Code to deliver reproducible systems that run reliably at close to zero cost.
 
 ---
 
