@@ -22,7 +22,7 @@
 
 
 ## Selected Project
-### 🚎 Real-Time Geospatial Data Pipeline for Trolleybus Reliability (MSc Thesis – In Progress)
+### 🚎 Real-Time Geospatial Data Pipeline for Trolleybus Reliability (MSc Thesis – Proposed)
 
 **Real-Time Mobility & Spatiotemporal Analytics Platform**
 
@@ -42,7 +42,7 @@
 
 ---
 
-### 🍔 Food Delivery Data Platform (CDEBite)
+### 🍔 Food Delivery Data Platform (CDEBite) -- Ongoing
 
 **Cloud Batch & Dimensional Data Platform**
 
